@@ -1,0 +1,65 @@
+.impact {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgba(17,24,39,.5);
+    padding: 4em 1em;
+    color: #fff;
+}
+
+.impact__title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+
+.impact__section {
+    margin-bottom: 3.5rem;
+}
+
+.impact__name {
+    color: #4ade80;
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.impact__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.impact__card {
+    border: 1px solid #374151;
+    background: rgba(31,41,55,.5);
+    padding: 1.5em;
+    border-radius: 10px;
+}
+
+.impact__span {
+    font-weight: 600;
+    margin-bottom: 0.8em;
+    display: block;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+}
+
+.impact__ach {
+    line-height: 1.5;
+    margin-bottom: 0.5em;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .impact__grid {
+        grid-template-columns: 1fr;
+    }
+    .impact {
+        padding: 16px 16px;
+    }
+}
+
+.impact__ach {
+    margin-left: 15px;
+    color: #9ca3af;
+}
+

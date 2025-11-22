@@ -1,0 +1,96 @@
+.projects__card {
+    padding: 1.5rem;
+    background: #11182780;
+    border-radius: .75rem;
+    border: 1px solid rgba(229, 231, 235, 0.100);
+}
+
+.projects__title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.projects {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.projects__name {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+}
+
+.projects__desc {
+    color: #9ca3af;
+    margin-bottom: 1.5rem;
+}
+
+.projects__name_dop {
+    font-weight: 600;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    margin-bottom: .5rem;
+}
+
+.projects__menu {
+    list-style: disc;
+    padding-left: 15px;
+    margin-bottom: 1.5rem;
+}
+
+.projects__box {
+    display: flex;
+    gap: .5rem;
+    flex-wrap: wrap;
+}
+
+
+
+.projects__dop {
+    font-size: .875rem;
+    line-height: 1.25rem;
+    padding-top: .25rem;
+    padding-bottom: .25rem;
+    padding-left: .75rem;
+    padding-right: .75rem;
+    background: #3b82f61a;
+    border: 1px solid #3b82f633;
+    border-radius: 9999px;
+}
+
+.projects__btn {
+    font-size: .875rem;
+    line-height: 1.25rem;
+    padding-top: .25rem;
+    padding-bottom: .25rem;
+    padding-left: .75rem;
+    padding-right: .75rem;
+    background: #3b82f61a;
+    border: 1px solid #3b82f633;
+    border-radius: 9999px;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+}
+
+.projects__key {
+    line-height: 2em;
+}
+
+@media (max-width: 768px) { 
+    .projects {
+        padding: 32px 16px;
+    }
+
+    .projects__title {
+        margin-bottom: 0;
+        margin-top: 1em;
+    }
+}
